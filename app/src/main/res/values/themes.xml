@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Givenapoc.Base" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0C1118</item>
+        <item name="android:colorAccent">#BDFEA8</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#0C1118</item>
+        <item name="android:navigationBarColor">#0C1118</item>
+    </style>
+    <style name="Theme.Givenapoc" parent="Theme.Givenapoc.Base" />
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Givenapoc" parent="Theme.Givenapoc.Base">
+        <item name="android:windowSplashScreenBackground">#0C1118</item>
+    </style>
+</resources>
